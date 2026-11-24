@@ -9,6 +9,60 @@
     {
       "versions": [
         {
+          "version": "261002",
+          "date": "2026-11-24T00:42:50Z",
+          "size": 120774497,
+          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-vn.com.vng.zingalo-261002-415cb57752/Zalo-261002.ipa",
+          "minOSVersion": "10.0",
+          "localizedDescription": "Zalo tool\ncài đặt tự mò vì nó nằm hết ở App",
+          "sha256": "82219593c4342fb93cc356839ac16a3591f0dcfcb7a20febee292eee4989896c",
+          "_githubReleaseId": 456170450,
+          "_githubTag": "ipa-vn.com.vng.zingalo-261002-415cb57752",
+          "_ipaBundleIdentifier": "vn.com.vng.zingalo",
+          "_ipaVersion": "261002",
+          "_originalURL": ""
+        },
+        {
+          "version": "261001",
+          "date": "2026-10-14T03:26:15Z",
+          "size": 118611057,
+          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-vn.com.vng.zingalo-261001-597a1331a3/Zalo-261001.ipa",
+          "minOSVersion": "15.1",
+          "localizedDescription": "nhân bản\nipa trắng chưa qua chỉnh sửa",
+          "sha256": "da7b25076e3e878e51d77ab3dbb6bca451cc126efed7a924519c3c55d149f02f",
+          "_githubReleaseId": 412309116,
+          "_githubTag": "ipa-vn.com.vng.zingalo-261001-597a1331a3",
+          "_ipaBundleIdentifier": "vn.com.vng.zingalo",
+          "_ipaVersion": "261001",
+          "_originalURL": "https://decrypt.download/api/downloads/58afc6c8-3da7-4bf3-9d7b-495cb500da16"
+        }
+      ],
+      "version": "261002",
+      "size": 120774497,
+      "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-vn.com.vng.zingalo-261002-415cb57752/Zalo-261002.ipa",
+      "minOSVersion": "10.0",
+      "sha256": "82219593c4342fb93cc356839ac16a3591f0dcfcb7a20febee292eee4989896c",
+      "name": "Zalo",
+      "bundleIdentifier": "vn.com.vng.zingalo",
+      "developerName": "CSign Mod",
+      "localizedDescription": "Zalo tool\ncài đặt tự mò vì nó nằm hết ở App",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/d1/c1/41d1c1ab-315b-f657-af41-4214d2876003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "versionDate": "2026-11-24T00:42:50Z",
+      "tags": [
+        "social"
+      ],
+      "category": "social",
+      "_manager": {
+        "releaseId": 456170450,
+        "tag": "ipa-vn.com.vng.zingalo-261002-415cb57752",
+        "originalURL": "",
+        "ipaBundleIdentifier": "vn.com.vng.zingalo",
+        "ipaVersion": "261002"
+      }
+    },
+    {
+      "versions": [
+        {
           "version": "3.5.2790",
           "date": "2026-11-20T07:28:11Z",
           "size": 106938373,
@@ -631,46 +685,6 @@
         "originalURL": "",
         "ipaBundleIdentifier": "com.adobe.lrmobilephone",
         "ipaVersion": "11.6.10"
-      }
-    },
-    {
-      "versions": [
-        {
-          "version": "261001",
-          "date": "2026-10-14T03:26:15Z",
-          "size": 118611057,
-          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-vn.com.vng.zingalo-261001-597a1331a3/Zalo-261001.ipa",
-          "minOSVersion": "15.1",
-          "localizedDescription": "nhân bản\nipa trắng chưa qua chỉnh sửa",
-          "sha256": "da7b25076e3e878e51d77ab3dbb6bca451cc126efed7a924519c3c55d149f02f",
-          "_githubReleaseId": 412309116,
-          "_githubTag": "ipa-vn.com.vng.zingalo-261001-597a1331a3",
-          "_ipaBundleIdentifier": "vn.com.vng.zingalo",
-          "_ipaVersion": "261001",
-          "_originalURL": "https://decrypt.download/api/downloads/58afc6c8-3da7-4bf3-9d7b-495cb500da16"
-        }
-      ],
-      "version": "261001",
-      "size": 118611057,
-      "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-vn.com.vng.zingalo-261001-597a1331a3/Zalo-261001.ipa",
-      "minOSVersion": "15.1",
-      "sha256": "da7b25076e3e878e51d77ab3dbb6bca451cc126efed7a924519c3c55d149f02f",
-      "name": "Zalo",
-      "bundleIdentifier": "vn.com.vng.zingalo",
-      "developerName": "CSign Mod",
-      "localizedDescription": "nhân bản\nipa trắng chưa qua chỉnh sửa",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/d1/c1/41d1c1ab-315b-f657-af41-4214d2876003/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "versionDate": "2026-10-14T03:26:15Z",
-      "tags": [
-        "social"
-      ],
-      "category": "social",
-      "_manager": {
-        "releaseId": 412309116,
-        "tag": "ipa-vn.com.vng.zingalo-261001-597a1331a3",
-        "originalURL": "https://decrypt.download/api/downloads/58afc6c8-3da7-4bf3-9d7b-495cb500da16",
-        "ipaBundleIdentifier": "vn.com.vng.zingalo",
-        "ipaVersion": "261001"
       }
     },
     {
