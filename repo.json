@@ -9,6 +9,46 @@
     {
       "versions": [
         {
+          "version": "592.0.0",
+          "date": "2027-01-01T03:04:42Z",
+          "size": 151764907,
+          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-com.facebook.Messenger2-592.0.0-fb1c1aead0/Messenger-2-592.0.0.ipa",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Messenger 2 không trùng data\nĐây chỉ là app clone nên sẽ không có thông báo, giữ nền sẽ có, app sạch không tiêm file mod nào vào",
+          "sha256": "66d0226e5410fbed2628bef0c498c7f5e1cc47b85356b813e782fd19f7701d0c",
+          "_githubReleaseId": 506073024,
+          "_githubTag": "ipa-com.facebook.Messenger2-592.0.0-fb1c1aead0",
+          "_ipaBundleIdentifier": "com.facebook.Messenger2",
+          "_ipaVersion": "592.0.0",
+          "_originalURL": ""
+        }
+      ],
+      "version": "592.0.0",
+      "size": 151764907,
+      "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-com.facebook.Messenger2-592.0.0-fb1c1aead0/Messenger-2-592.0.0.ipa",
+      "minOSVersion": "15.1",
+      "sha256": "66d0226e5410fbed2628bef0c498c7f5e1cc47b85356b813e782fd19f7701d0c",
+      "name": "Messenger 2",
+      "bundleIdentifier": "com.facebook.Messenger2",
+      "developerName": "JBxTS",
+      "localizedDescription": "Messenger 2 không trùng data\nĐây chỉ là app clone nên sẽ không có thông báo, giữ nền sẽ có, app sạch không tiêm file mod nào vào",
+      "iconURL": "https://i.imgur.com/0qP4rvM.jpeg",
+      "versionDate": "2027-01-01T03:04:42Z",
+      "tags": [
+        "social"
+      ],
+      "category": "social",
+      "_manager": {
+        "releaseId": 506073024,
+        "tag": "ipa-com.facebook.Messenger2-592.0.0-fb1c1aead0",
+        "originalURL": "",
+        "ipaBundleIdentifier": "com.facebook.Messenger2",
+        "ipaVersion": "592.0.0"
+      }
+    },
+    {
+      "versions": [
+        {
           "version": "261002",
           "date": "2026-11-24T00:42:50Z",
           "size": 120774497,
