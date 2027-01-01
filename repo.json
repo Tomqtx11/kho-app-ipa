@@ -9,6 +9,46 @@
     {
       "versions": [
         {
+          "version": "9.2.1",
+          "date": "2027-01-01T03:15:45Z",
+          "size": 152533768,
+          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-com.soundcloud.TouchApp-9.2.1-05708c1df2/SoundCloud-9.2.1.ipa",
+          "minOSVersion": "10.0",
+          "localizedDescription": "tắt quảng cáo",
+          "sha256": "325463783e6bedd7e8a6a6dac01564f7d296f2506ea67b61054d130ad0a04ba2",
+          "_githubReleaseId": 506079752,
+          "_githubTag": "ipa-com.soundcloud.TouchApp-9.2.1-05708c1df2",
+          "_ipaBundleIdentifier": "com.soundcloud.TouchApp",
+          "_ipaVersion": "9.2.1",
+          "_originalURL": ""
+        }
+      ],
+      "version": "9.2.1",
+      "size": 152533768,
+      "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-com.soundcloud.TouchApp-9.2.1-05708c1df2/SoundCloud-9.2.1.ipa",
+      "minOSVersion": "10.0",
+      "sha256": "325463783e6bedd7e8a6a6dac01564f7d296f2506ea67b61054d130ad0a04ba2",
+      "name": "SoundCloud",
+      "bundleIdentifier": "com.soundcloud.TouchApp",
+      "developerName": "CSign Mod",
+      "localizedDescription": "tắt quảng cáo",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/5e/00/2b5e007f-3651-939c-6b10-19cb6a0f0a14/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "versionDate": "2027-01-01T03:15:45Z",
+      "tags": [
+        "media"
+      ],
+      "category": "entertainment",
+      "_manager": {
+        "releaseId": 506079752,
+        "tag": "ipa-com.soundcloud.TouchApp-9.2.1-05708c1df2",
+        "originalURL": "",
+        "ipaBundleIdentifier": "com.soundcloud.TouchApp",
+        "ipaVersion": "9.2.1"
+      }
+    },
+    {
+      "versions": [
+        {
           "version": "592.0.0",
           "date": "2027-01-01T03:04:42Z",
           "size": 151764907,
