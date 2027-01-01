@@ -9,6 +9,47 @@
     {
       "versions": [
         {
+          "version": "3.2.22",
+          "date": "2027-01-01T12:37:37Z",
+          "size": 17748377,
+          "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-bannei.id.vn-3.2.22-1333a31deb/5013-3.2.22.ipa",
+          "minOSVersion": "15.0",
+          "localizedDescription": "Patch vào tệp để hack và mod",
+          "sha256": "2764d4705cc9beea945f4c1f619e169c98617ea598bd45068fe0926f6106b216",
+          "_githubReleaseId": 506459818,
+          "_githubTag": "ipa-bannei.id.vn-3.2.22-1333a31deb",
+          "_ipaBundleIdentifier": "bannei.id.vn",
+          "_ipaVersion": "3.2.22",
+          "_originalURL": ""
+        }
+      ],
+      "version": "3.2.22",
+      "size": 17748377,
+      "downloadURL": "https://github.com/Tomqtx11/kho-app-ipa/releases/download/ipa-bannei.id.vn-3.2.22-1333a31deb/5013-3.2.22.ipa",
+      "minOSVersion": "15.0",
+      "sha256": "2764d4705cc9beea945f4c1f619e169c98617ea598bd45068fe0926f6106b216",
+      "name": "5013",
+      "bundleIdentifier": "bannei.id.vn",
+      "developerName": "CSign Mod",
+      "localizedDescription": "Patch vào tệp để hack và mod",
+      "iconURL": "https://i.imgur.com/0qP4rvM.jpeg",
+      "versionDate": "2027-01-01T12:37:37Z",
+      "tags": [
+        "utility",
+        "other"
+      ],
+      "category": "utilities",
+      "_manager": {
+        "releaseId": 506459818,
+        "tag": "ipa-bannei.id.vn-3.2.22-1333a31deb",
+        "originalURL": "",
+        "ipaBundleIdentifier": "bannei.id.vn",
+        "ipaVersion": "3.2.22"
+      }
+    },
+    {
+      "versions": [
+        {
           "version": "9.2.1",
           "date": "2027-01-01T03:15:45Z",
           "size": 152533768,
